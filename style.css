@@ -6,8 +6,22 @@ main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
 header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
 header img { width: 72px; height: 72px; border-radius: 16px; }
 h1 { margin: 0; font-size: 28px; line-height: 1.2; }
-h2 { margin: 32px 0 8px; font-size: 20px; }
+h2 { margin: 40px 0 8px; font-size: 22px; }
+h3 { margin: 24px 0 4px; font-size: 17px; }
 p, li { margin: 8px 0; }
 ul { padding-left: 20px; }
 a { color: var(--link); }
 footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 15px; }
+.lead { font-size: 20px; line-height: 1.5; }
+.note { color: var(--quiet); font-size: 15px; }
+.button { display: inline-block; padding: 12px 20px; border-radius: 12px; background: #b3261a; color: #fff; font-weight: 600; text-decoration: none; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+figcaption { margin-top: 6px; color: var(--quiet); font-size: 15px; }
+.wide { margin: 24px 0; }
+.shots { display: grid; gap: 24px; }
+@media (min-width: 1000px) {
+  .wide { margin-left: -160px; margin-right: -160px; }
+  .shots { grid-template-columns: 1fr 1fr; }
+  .shots figure:first-child { grid-column: 1 / -1; }
+}
